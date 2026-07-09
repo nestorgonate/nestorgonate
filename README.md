@@ -22,10 +22,10 @@ Apasionado por el desarrollo backend, el diseño de redes y la ciberseguridad.
 
 | Área | Tecnologías |
 | :--- | :--- |
-| **Lenguajes** | Go (Main), Rust (Learning) |
+| **Lenguajes** | Go (Main), Java, Python, Rust (Learning) |
 | **Arquitectura & Backend**| Arquitectura Hexagonal, Gin, Axum, REST APIs |
 | **Redes & Infraestructura**| Diseño de topologías de red, TCP/IP, UDP, HTTP/gRPC, Docker |
-| **Backend & APIs** | Gin, Axum |
+| **Backend & APIs** | Gin, Axum, Spring Boot, FastAPI |
 | **Bases de Datos** | PostgreSQL, Redis, MongoDB |
 
 ---
